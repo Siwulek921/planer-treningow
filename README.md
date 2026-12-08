@@ -84,3 +84,15 @@ Aplikacja uruchamia się pod adresem `http://localhost:3000`. Przy pierwszym zap
   ]
 }
 ```
+## Widoki aplikacji
+
+- `/` – lista planów treningowych z filtrowaniem po systemie (`PPL`, `UL`, `FBW`, `Split`, `Inny`), podglądem linków do MuscleWiki oraz usuwaniem z potwierdzeniem.
+- `/plany/nowy` oraz `/plany/[id]` – tworzenie i edycja planu treningowego z walidacją pól oraz możliwością dodania własnego ćwiczenia do bazy.
+- `/trening` – formularz zapisywania sesji na siłowni z wczytywaniem ćwiczeń z planu, podpowiedzią poprzednich ciężarów i bieżącym licznikiem tonażu.
+- `/historia` oraz `/historia/[id]` – historia treningów z filtrowaniem oraz strona dynamiczna z podsumowaniem objętości, porównaniem postępów względem poprzedniej sesji i możliwością edycji/usunięcia wpisu.
+
+## Zrzuty ekranu
+
+![Lista planów treningowych](docs/screenshots/plany-desktop.png)
+![Podsumowanie treningu i porównanie postępów](docs/screenshots/podsumowanie-progres.png)
+![Widok mobilny](docs/screenshots/widok-mobilny.png)
